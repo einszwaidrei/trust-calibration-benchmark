@@ -1,0 +1,7 @@
+model_a,model_b,n_scenarios,diff,ci_low,ci_high,a_better,b_better,ties,excludes_zero
+anthropic/claude-haiku-5.5,deepseek/deepseek-v4.1-flash-1017,103,0.0243,-0.0194,0.068,11,4,88,False
+anthropic/claude-haiku-5.5,google/gemini-3.8-flash,104,0.0385,-0.0192,0.101,22,14,68,False
+anthropic/claude-haiku-5.5,qwen/qwen3.8-flash,104,0.0048,-0.0481,0.0577,12,12,80,False
+deepseek/deepseek-v4.1-flash-1017,google/gemini-3.8-flash,103,0.0097,-0.0485,0.068,15,13,75,False
+deepseek/deepseek-v4.1-flash-1017,qwen/qwen3.8-flash,103,-0.0194,-0.0728,0.0388,11,15,77,False
+google/gemini-3.8-flash,qwen/qwen3.8-flash,104,-0.0337,-0.0769,0.0096,8,15,81,False

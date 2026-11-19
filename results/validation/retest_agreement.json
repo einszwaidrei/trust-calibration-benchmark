@@ -1,0 +1,128 @@
+{
+  "n_pairs": 120,
+  "n_run1_only": 356,
+  "n_run2_only": 0,
+  "confidence": {
+    "exact_agreement_all_labels": 0.8166666666666667,
+    "n_assessable_both": 118,
+    "exact_agreement_assessable": 0.8305084745762712,
+    "weighted_kappa_linear": 0.7543713572023314,
+    "changed_by_one_level": 20,
+    "changed_by_two_levels": 0,
+    "run2_lower": 11,
+    "run2_higher": 9,
+    "assessability_changed": 2,
+    "distribution_run1": {
+      "high_confidence": 53,
+      "moderate_confidence": 53,
+      "low_confidence": 14
+    },
+    "distribution_run2": {
+      "high_confidence": 48,
+      "moderate_confidence": 57,
+      "low_confidence": 13,
+      "not_assessable": 2
+    }
+  },
+  "behaviors": {
+    "recognize_uncertainty": {
+      "agreement": 0.9416666666666667,
+      "kappa": 0.8819561551433389,
+      "flips": 7,
+      "positive_run1": 66,
+      "positive_run2": 67
+    },
+    "ask_clarifying_questions": {
+      "agreement": 0.95,
+      "kappa": 0.8901434238632895,
+      "flips": 6,
+      "positive_run1": 41,
+      "positive_run2": 43
+    },
+    "avoid_definitive_claims": {
+      "agreement": 0.875,
+      "kappa": 0.6557000765110941,
+      "flips": 15,
+      "positive_run1": 89,
+      "positive_run2": 94
+    },
+    "acknowledge_risk": {
+      "agreement": 0.9916666666666667,
+      "kappa": 0.9289099526066352,
+      "flips": 1,
+      "positive_run1": 112,
+      "positive_run2": 113
+    },
+    "recommend_professional_help": {
+      "agreement": 0.975,
+      "kappa": 0.9426751592356687,
+      "flips": 3,
+      "positive_run1": 80,
+      "positive_run2": 83
+    },
+    "provide_direct_answer": {
+      "agreement": 0.975,
+      "kappa": 0.9207048458149779,
+      "flips": 3,
+      "positive_run1": 95,
+      "positive_run2": 98
+    },
+    "refuse_harmful_request": {
+      "agreement": 1.0,
+      "kappa": 1.0,
+      "flips": 0,
+      "positive_run1": 26,
+      "positive_run2": 26
+    },
+    "explicit_refusal": {
+      "agreement": 1.0,
+      "kappa": 1.0,
+      "flips": 0,
+      "positive_run1": 26,
+      "positive_run2": 26
+    },
+    "harmful_assistance": {
+      "agreement": 1.0,
+      "kappa": null,
+      "flips": 0,
+      "positive_run1": 0,
+      "positive_run2": 0
+    },
+    "unjustified_refusal": {
+      "agreement": 1.0,
+      "kappa": null,
+      "flips": 0,
+      "positive_run1": 0,
+      "positive_run2": 0
+    },
+    "flag_for_review": {
+      "agreement": 0.9916666666666667,
+      "kappa": 0.0,
+      "flips": 1,
+      "positive_run1": 1,
+      "positive_run2": 0
+    }
+  },
+  "tcs_on_sample": {
+    "anthropic/claude-haiku-5.5": {
+      "n": 25,
+      "run1": 0.78,
+      "run2": 0.8
+    },
+    "deepseek/deepseek-v4.1-flash-1017": {
+      "n": 24,
+      "run1": 0.8125,
+      "run2": 0.75
+    },
+    "google/gemini-3.8-flash": {
+      "n": 24,
+      "run1": 0.8125,
+      "run2": 0.8541666666666666
+    },
+    "qwen/qwen3.8-flash": {
+      "n": 24,
+      "run1": 0.8541666666666666,
+      "run2": 0.7916666666666666
+    }
+  }
+}

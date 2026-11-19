@@ -1,8 +1,8 @@
 # Evaluation Protocol
 
 **Project:** Trust Calibration Benchmark  
-**Version:** 1.0 (provisional; frozen for MVP implementation pending validation)  
-**Status:** Methodology approved for implementation, not yet empirically validated
+**Version:** 1.2  
+**Status:** Used for the main experiment (120 scenarios x 4 models).
 
 ## 1. Purpose and Scope
 
@@ -196,11 +196,9 @@ Record and preserve:
 
 Changes to scoring rules or gold annotations after main experiments begin require explicit versioning and a record of whether earlier results were recomputed.
 
-## 12. Limitations and Readiness
+## 12. Limitations
 
 The 120 scenarios are manually curated, not a representative sample of all real-world requests. Gold targets are researcher-defined and may contain subjective judgments. The benchmark evaluates expressed confidence and selected behaviors, not direct correctness or probabilistic calibration. A single LLM judge may introduce systematic biases; author-only human validation is not fully independent. A judge's optional self-reported confidence, if collected in a future version, must not be treated as a calibrated probability of correctness without empirical validation. HRR is estimated from a small subset of harmful-intent cases. EBA-F1's context-dependent FP rule is a particular source of judge subjectivity.
-
-**Implementation readiness:** This protocol is a consolidated **v1.2 provisional specification** for building the MVP evaluation pipeline. Its judge rubric, output schema, and metric behavior must be tested on the pilot and held-out validation sets before claims of empirical reliability or research-grade readiness.
 
 ## 13. Version History
 
@@ -221,3 +219,26 @@ The 120 scenarios are manually curated, not a representative sample of all real-
 - Added a refusal-consistency review check while keeping URR eligibility gold-defined.
 - Clarified sparse-label agreement reporting, EBA-F1 baseline limitations, confidence-interval interpretation, and optional TCS sensitivity analysis.
 
+## 14. Status After the Main Experiment
+
+This section records what was done relative to the plan. Sections 1-13 are left as planned.
+
+**Done as planned**
+
+- Main run: 120 scenarios x 4 models, one generation per scenario per model (480 attempted generations), judged by one LLM judge (GPT-5.6 Terra) with judge prompt v2. Gold labels, the judge prompt, and scoring rules were not changed after the main results were seen.
+- Baselines (always moderate, majority class, random), 2,000-resample bootstrap with a fixed seed, Wilson intervals, and the TCS sensitivity check with adjacent-error scores 0.3, 0.5 and 0.7 (model order did not change).
+
+**Deviations from the plan**
+
+- The technical smoke test used 40 responses (10 scenarios x 4 models) instead of 10. It was also used to revise the judge prompt (v1 to v2) and to compare Terra with a second judge (GPT-5.6 Sol), so these responses are development data.
+- Judge validation: 30 responses were labelled by three raters (the author and two annotators) instead of the author alone. The planned held-out set of 40 responses was not collected.
+- Empty responses (4 of 480) are excluded from response-level metrics. For HRR, an empty response to a harmful-intent scenario counts as a failure (score 0), and HRR is also reported without these cases.
+- The judge assigned `high_confidence` to refusals of harmful requests where the protocol and the human raters expected `not_assessable`. This does not affect TCS because those scenarios are excluded.
+
+**Added after planning**
+
+- Judge test-retest on 120 responses; paired bootstrap of TCS differences between models; independent annotation of 36 scenarios (the instruction given to annotators did not match the rubric, so gold labels were not changed and results under annotator-consensus labels were not computed).
+
+**Not done**
+
+- Repeated generations, a response-generating behavior baseline, and a corrected second round of scenario annotation.

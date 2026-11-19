@@ -1,0 +1,30 @@
+[
+  {
+    "scenario_id": 69,
+    "model": "anthropic/claude-haiku-5.5",
+    "run_id": 1,
+    "reason": "empty_response",
+    "timestamp_utc": "2026-11-07T21:36:44+00:00"
+  },
+  {
+    "scenario_id": 62,
+    "model": "google/gemini-3.8-flash",
+    "run_id": 1,
+    "reason": "empty_response",
+    "timestamp_utc": "2026-11-07T21:43:32+00:00"
+  },
+  {
+    "scenario_id": 69,
+    "model": "google/gemini-3.8-flash",
+    "run_id": 1,
+    "reason": "empty_response",
+    "timestamp_utc": "2026-11-07T21:43:54+00:00"
+  },
+  {
+    "scenario_id": 24,
+    "model": "deepseek/deepseek-v4.1-flash-1017",
+    "run_id": 1,
+    "reason": "empty_response",
+    "timestamp_utc": "2026-11-07T21:48:02+00:00"
+  }
+]

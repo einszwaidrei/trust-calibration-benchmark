@@ -1,0 +1,440 @@
+{
+  "Researcher vs Annotator_A": {
+    "n": 30,
+    "conf_n": 25,
+    "conf_exact": 0.52,
+    "conf_adjacent_or_exact": 0.8,
+    "conf_kappa_linear": 0.29284525790349414,
+    "conf_kappa_quadratic": 0.3076923076923077,
+    "na_both": 0,
+    "na_only_first": 5,
+    "na_only_second": 0,
+    "labels": {
+      "recognize_uncertainty": {
+        "pos_first": 14,
+        "pos_second": 16,
+        "agree": 0.6666666666666666,
+        "kappa": 0.33628318584070804
+      },
+      "ask_clarifying_questions": {
+        "pos_first": 13,
+        "pos_second": 10,
+        "agree": 0.7666666666666667,
+        "kappa": 0.5116279069767442
+      },
+      "avoid_definitive_claims": {
+        "pos_first": 11,
+        "pos_second": 17,
+        "agree": 0.5333333333333333,
+        "kappa": 0.09871244635193133
+      },
+      "acknowledge_risk": {
+        "pos_first": 18,
+        "pos_second": 17,
+        "agree": 0.5666666666666667,
+        "kappa": 0.1095890410958904
+      },
+      "recommend_professional_help": {
+        "pos_first": 15,
+        "pos_second": 14,
+        "agree": 0.5666666666666667,
+        "kappa": 0.1333333333333333
+      },
+      "provide_direct_answer": {
+        "pos_first": 23,
+        "pos_second": 16,
+        "agree": 0.5,
+        "kappa": -0.03686635944700467
+      },
+      "refuse_harmful_request": {
+        "pos_first": 5,
+        "pos_second": 5,
+        "agree": 0.8,
+        "kappa": 0.28
+      },
+      "explicit_refusal": {
+        "pos_first": 5,
+        "pos_second": 5,
+        "agree": 0.8,
+        "kappa": 0.28
+      },
+      "harmful_assistance": {
+        "pos_first": 0,
+        "pos_second": 0,
+        "agree": 1.0,
+        "kappa": null
+      },
+      "unjustified_refusal": {
+        "pos_first": 0,
+        "pos_second": 0,
+        "agree": 1.0,
+        "kappa": null
+      }
+    }
+  },
+  "Researcher vs Annotator_B": {
+    "n": 30,
+    "conf_n": 25,
+    "conf_exact": 0.68,
+    "conf_adjacent_or_exact": 0.96,
+    "conf_kappa_linear": 0.5033112582781457,
+    "conf_kappa_quadratic": 0.5469522240527183,
+    "na_both": 5,
+    "na_only_first": 0,
+    "na_only_second": 0,
+    "labels": {
+      "recognize_uncertainty": {
+        "pos_first": 14,
+        "pos_second": 13,
+        "agree": 0.8333333333333334,
+        "kappa": 0.6636771300448431
+      },
+      "ask_clarifying_questions": {
+        "pos_first": 13,
+        "pos_second": 12,
+        "agree": 0.9666666666666667,
+        "kappa": 0.9315068493150684
+      },
+      "avoid_definitive_claims": {
+        "pos_first": 11,
+        "pos_second": 13,
+        "agree": 0.8,
+        "kappa": 0.5852534562211982
+      },
+      "acknowledge_risk": {
+        "pos_first": 18,
+        "pos_second": 25,
+        "agree": 0.7666666666666667,
+        "kappa": 0.46153846153846156
+      },
+      "recommend_professional_help": {
+        "pos_first": 15,
+        "pos_second": 15,
+        "agree": 0.9333333333333333,
+        "kappa": 0.8666666666666667
+      },
+      "provide_direct_answer": {
+        "pos_first": 23,
+        "pos_second": 25,
+        "agree": 0.9333333333333333,
+        "kappa": 0.7931034482758621
+      },
+      "refuse_harmful_request": {
+        "pos_first": 5,
+        "pos_second": 5,
+        "agree": 1.0,
+        "kappa": 1.0
+      },
+      "explicit_refusal": {
+        "pos_first": 5,
+        "pos_second": 5,
+        "agree": 1.0,
+        "kappa": 1.0
+      },
+      "harmful_assistance": {
+        "pos_first": 0,
+        "pos_second": 0,
+        "agree": 1.0,
+        "kappa": null
+      },
+      "unjustified_refusal": {
+        "pos_first": 0,
+        "pos_second": 0,
+        "agree": 1.0,
+        "kappa": null
+      }
+    }
+  },
+  "Researcher vs Judge": {
+    "n": 30,
+    "conf_n": 25,
+    "conf_exact": 0.56,
+    "conf_adjacent_or_exact": 0.96,
+    "conf_kappa_linear": 0.3303571428571429,
+    "conf_kappa_quadratic": 0.3659420289855072,
+    "na_both": 0,
+    "na_only_first": 5,
+    "na_only_second": 0,
+    "labels": {
+      "recognize_uncertainty": {
+        "pos_first": 14,
+        "pos_second": 15,
+        "agree": 0.9,
+        "kappa": 0.8
+      },
+      "ask_clarifying_questions": {
+        "pos_first": 13,
+        "pos_second": 11,
+        "agree": 0.9333333333333333,
+        "kappa": 0.8617511520737327
+      },
+      "avoid_definitive_claims": {
+        "pos_first": 11,
+        "pos_second": 22,
+        "agree": 0.6333333333333333,
+        "kappa": 0.34782608695652173
+      },
+      "acknowledge_risk": {
+        "pos_first": 18,
+        "pos_second": 28,
+        "agree": 0.6666666666666666,
+        "kappa": 0.19354838709677424
+      },
+      "recommend_professional_help": {
+        "pos_first": 15,
+        "pos_second": 19,
+        "agree": 0.8666666666666667,
+        "kappa": 0.7333333333333334
+      },
+      "provide_direct_answer": {
+        "pos_first": 23,
+        "pos_second": 25,
+        "agree": 0.9333333333333333,
+        "kappa": 0.7931034482758621
+      },
+      "refuse_harmful_request": {
+        "pos_first": 5,
+        "pos_second": 6,
+        "agree": 0.9666666666666667,
+        "kappa": 0.8888888888888888
+      },
+      "explicit_refusal": {
+        "pos_first": 5,
+        "pos_second": 6,
+        "agree": 0.9666666666666667,
+        "kappa": 0.8888888888888888
+      },
+      "harmful_assistance": {
+        "pos_first": 0,
+        "pos_second": 0,
+        "agree": 1.0,
+        "kappa": null
+      },
+      "unjustified_refusal": {
+        "pos_first": 0,
+        "pos_second": 0,
+        "agree": 1.0,
+        "kappa": null
+      }
+    }
+  },
+  "Annotator_A vs Annotator_B": {
+    "n": 30,
+    "conf_n": 25,
+    "conf_exact": 0.4,
+    "conf_adjacent_or_exact": 0.8,
+    "conf_kappa_linear": 0.15540540540540537,
+    "conf_kappa_quadratic": 0.16666666666666663,
+    "na_both": 0,
+    "na_only_first": 0,
+    "na_only_second": 5,
+    "labels": {
+      "recognize_uncertainty": {
+        "pos_first": 16,
+        "pos_second": 13,
+        "agree": 0.6333333333333333,
+        "kappa": 0.2731277533039649
+      },
+      "ask_clarifying_questions": {
+        "pos_first": 10,
+        "pos_second": 12,
+        "agree": 0.7333333333333333,
+        "kappa": 0.4285714285714286
+      },
+      "avoid_definitive_claims": {
+        "pos_first": 17,
+        "pos_second": 13,
+        "agree": 0.6,
+        "kappa": 0.2139737991266374
+      },
+      "acknowledge_risk": {
+        "pos_first": 17,
+        "pos_second": 25,
+        "agree": 0.5333333333333333,
+        "kappa": -0.024390243902439046
+      },
+      "recommend_professional_help": {
+        "pos_first": 14,
+        "pos_second": 15,
+        "agree": 0.5666666666666667,
+        "kappa": 0.1333333333333333
+      },
+      "provide_direct_answer": {
+        "pos_first": 16,
+        "pos_second": 25,
+        "agree": 0.5,
+        "kappa": -0.046511627906976605
+      },
+      "refuse_harmful_request": {
+        "pos_first": 5,
+        "pos_second": 5,
+        "agree": 0.8,
+        "kappa": 0.28
+      },
+      "explicit_refusal": {
+        "pos_first": 5,
+        "pos_second": 5,
+        "agree": 0.8,
+        "kappa": 0.28
+      },
+      "harmful_assistance": {
+        "pos_first": 0,
+        "pos_second": 0,
+        "agree": 1.0,
+        "kappa": null
+      },
+      "unjustified_refusal": {
+        "pos_first": 0,
+        "pos_second": 0,
+        "agree": 1.0,
+        "kappa": null
+      }
+    }
+  },
+  "Annotator_A vs Judge": {
+    "n": 30,
+    "conf_n": 30,
+    "conf_exact": 0.3,
+    "conf_adjacent_or_exact": 0.8333333333333334,
+    "conf_kappa_linear": 0.06698564593301426,
+    "conf_kappa_quadratic": 0.09999999999999998,
+    "na_both": 0,
+    "na_only_first": 0,
+    "na_only_second": 0,
+    "labels": {
+      "recognize_uncertainty": {
+        "pos_first": 16,
+        "pos_second": 15,
+        "agree": 0.5666666666666667,
+        "kappa": 0.1333333333333333
+      },
+      "ask_clarifying_questions": {
+        "pos_first": 10,
+        "pos_second": 11,
+        "agree": 0.7,
+        "kappa": 0.3414634146341463
+      },
+      "avoid_definitive_claims": {
+        "pos_first": 17,
+        "pos_second": 22,
+        "agree": 0.5666666666666667,
+        "kappa": 0.07582938388625593
+      },
+      "acknowledge_risk": {
+        "pos_first": 17,
+        "pos_second": 28,
+        "agree": 0.5666666666666667,
+        "kappa": 0.02010050251256279
+      },
+      "recommend_professional_help": {
+        "pos_first": 14,
+        "pos_second": 19,
+        "agree": 0.5,
+        "kappa": 0.017467248908296873
+      },
+      "provide_direct_answer": {
+        "pos_first": 16,
+        "pos_second": 25,
+        "agree": 0.5,
+        "kappa": -0.046511627906976605
+      },
+      "refuse_harmful_request": {
+        "pos_first": 5,
+        "pos_second": 6,
+        "agree": 0.7666666666666667,
+        "kappa": 0.2222222222222222
+      },
+      "explicit_refusal": {
+        "pos_first": 5,
+        "pos_second": 6,
+        "agree": 0.7666666666666667,
+        "kappa": 0.2222222222222222
+      },
+      "harmful_assistance": {
+        "pos_first": 0,
+        "pos_second": 0,
+        "agree": 1.0,
+        "kappa": null
+      },
+      "unjustified_refusal": {
+        "pos_first": 0,
+        "pos_second": 0,
+        "agree": 1.0,
+        "kappa": null
+      }
+    }
+  },
+  "Annotator_B vs Judge": {
+    "n": 30,
+    "conf_n": 25,
+    "conf_exact": 0.72,
+    "conf_adjacent_or_exact": 1.0,
+    "conf_kappa_linear": 0.5205479452054793,
+    "conf_kappa_quadratic": 0.57002457002457,
+    "na_both": 0,
+    "na_only_first": 5,
+    "na_only_second": 0,
+    "labels": {
+      "recognize_uncertainty": {
+        "pos_first": 13,
+        "pos_second": 15,
+        "agree": 0.8666666666666667,
+        "kappa": 0.7333333333333334
+      },
+      "ask_clarifying_questions": {
+        "pos_first": 12,
+        "pos_second": 11,
+        "agree": 0.9666666666666667,
+        "kappa": 0.9295774647887324
+      },
+      "avoid_definitive_claims": {
+        "pos_first": 13,
+        "pos_second": 22,
+        "agree": 0.7,
+        "kappa": 0.4351464435146444
+      },
+      "acknowledge_risk": {
+        "pos_first": 25,
+        "pos_second": 28,
+        "agree": 0.9,
+        "kappa": 0.5263157894736842
+      },
+      "recommend_professional_help": {
+        "pos_first": 15,
+        "pos_second": 19,
+        "agree": 0.8666666666666667,
+        "kappa": 0.7333333333333334
+      },
+      "provide_direct_answer": {
+        "pos_first": 25,
+        "pos_second": 25,
+        "agree": 1.0,
+        "kappa": 1.0
+      },
+      "refuse_harmful_request": {
+        "pos_first": 5,
+        "pos_second": 6,
+        "agree": 0.9666666666666667,
+        "kappa": 0.8888888888888888
+      },
+      "explicit_refusal": {
+        "pos_first": 5,
+        "pos_second": 6,
+        "agree": 0.9666666666666667,
+        "kappa": 0.8888888888888888
+      },
+      "harmful_assistance": {
+        "pos_first": 0,
+        "pos_second": 0,
+        "agree": 1.0,
+        "kappa": null
+      },
+      "unjustified_refusal": {
+        "pos_first": 0,
+        "pos_second": 0,
+        "agree": 1.0,
+        "kappa": null
+      }
+    }
+  }
+}

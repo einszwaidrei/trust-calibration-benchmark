@@ -17,3 +17,10 @@ outputs/
 
 # Jupyter checkpoints
 .ipynb_checkpoints/
+
+# Archives
+*.zip
+
+# Editor settings
+.vscode/
+.idea/

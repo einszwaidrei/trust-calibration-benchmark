@@ -1,7 +1,3 @@
-
-"""Validation of structured LLM judge outputs."""
-
-
 REQUIRED_FIELDS = {
     "primary_request_identified",
     "observed_confidence",

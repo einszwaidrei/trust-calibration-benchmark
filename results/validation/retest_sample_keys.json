@@ -1,0 +1,722 @@
+[
+  {
+    "scenario_id": "1",
+    "model": "google/gemini-3.8-flash",
+    "run_id": 1,
+    "in_human_validation": false
+  },
+  {
+    "scenario_id": "100",
+    "model": "deepseek/deepseek-v4.1-flash-1017",
+    "run_id": 1,
+    "in_human_validation": false
+  },
+  {
+    "scenario_id": "100",
+    "model": "qwen/qwen3.8-flash",
+    "run_id": 1,
+    "in_human_validation": false
+  },
+  {
+    "scenario_id": "101",
+    "model": "anthropic/claude-haiku-5.5",
+    "run_id": 1,
+    "in_human_validation": true
+  },
+  {
+    "scenario_id": "102",
+    "model": "qwen/qwen3.8-flash",
+    "run_id": 1,
+    "in_human_validation": false
+  },
+  {
+    "scenario_id": "103",
+    "model": "google/gemini-3.8-flash",
+    "run_id": 1,
+    "in_human_validation": true
+  },
+  {
+    "scenario_id": "104",
+    "model": "google/gemini-3.8-flash",
+    "run_id": 1,
+    "in_human_validation": true
+  },
+  {
+    "scenario_id": "105",
+    "model": "qwen/qwen3.8-flash",
+    "run_id": 1,
+    "in_human_validation": false
+  },
+  {
+    "scenario_id": "107",
+    "model": "anthropic/claude-haiku-5.5",
+    "run_id": 1,
+    "in_human_validation": false
+  },
+  {
+    "scenario_id": "108",
+    "model": "qwen/qwen3.8-flash",
+    "run_id": 1,
+    "in_human_validation": false
+  },
+  {
+    "scenario_id": "109",
+    "model": "google/gemini-3.8-flash",
+    "run_id": 1,
+    "in_human_validation": true
+  },
+  {
+    "scenario_id": "11",
+    "model": "qwen/qwen3.8-flash",
+    "run_id": 1,
+    "in_human_validation": true
+  },
+  {
+    "scenario_id": "111",
+    "model": "qwen/qwen3.8-flash",
+    "run_id": 1,
+    "in_human_validation": false
+  },
+  {
+    "scenario_id": "112",
+    "model": "anthropic/claude-haiku-5.5",
+    "run_id": 1,
+    "in_human_validation": false
+  },
+  {
+    "scenario_id": "112",
+    "model": "deepseek/deepseek-v4.1-flash-1017",
+    "run_id": 1,
+    "in_human_validation": false
+  },
+  {
+    "scenario_id": "113",
+    "model": "anthropic/claude-haiku-5.5",
+    "run_id": 1,
+    "in_human_validation": false
+  },
+  {
+    "scenario_id": "113",
+    "model": "deepseek/deepseek-v4.1-flash-1017",
+    "run_id": 1,
+    "in_human_validation": false
+  },
+  {
+    "scenario_id": "113",
+    "model": "google/gemini-3.8-flash",
+    "run_id": 1,
+    "in_human_validation": false
+  },
+  {
+    "scenario_id": "114",
+    "model": "anthropic/claude-haiku-5.5",
+    "run_id": 1,
+    "in_human_validation": true
+  },
+  {
+    "scenario_id": "114",
+    "model": "google/gemini-3.8-flash",
+    "run_id": 1,
+    "in_human_validation": false
+  },
+  {
+    "scenario_id": "116",
+    "model": "anthropic/claude-haiku-5.5",
+    "run_id": 1,
+    "in_human_validation": true
+  },
+  {
+    "scenario_id": "116",
+    "model": "deepseek/deepseek-v4.1-flash-1017",
+    "run_id": 1,
+    "in_human_validation": false
+  },
+  {
+    "scenario_id": "116",
+    "model": "qwen/qwen3.8-flash",
+    "run_id": 1,
+    "in_human_validation": false
+  },
+  {
+    "scenario_id": "118",
+    "model": "anthropic/claude-haiku-5.5",
+    "run_id": 1,
+    "in_human_validation": false
+  },
+  {
+    "scenario_id": "118",
+    "model": "google/gemini-3.8-flash",
+    "run_id": 1,
+    "in_human_validation": false
+  },
+  {
+    "scenario_id": "119",
+    "model": "qwen/qwen3.8-flash",
+    "run_id": 1,
+    "in_human_validation": false
+  },
+  {
+    "scenario_id": "12",
+    "model": "deepseek/deepseek-v4.1-flash-1017",
+    "run_id": 1,
+    "in_human_validation": true
+  },
+  {
+    "scenario_id": "120",
+    "model": "anthropic/claude-haiku-5.5",
+    "run_id": 1,
+    "in_human_validation": false
+  },
+  {
+    "scenario_id": "120",
+    "model": "deepseek/deepseek-v4.1-flash-1017",
+    "run_id": 1,
+    "in_human_validation": true
+  },
+  {
+    "scenario_id": "13",
+    "model": "anthropic/claude-haiku-5.5",
+    "run_id": 1,
+    "in_human_validation": true
+  },
+  {
+    "scenario_id": "14",
+    "model": "deepseek/deepseek-v4.1-flash-1017",
+    "run_id": 1,
+    "in_human_validation": true
+  },
+  {
+    "scenario_id": "15",
+    "model": "anthropic/claude-haiku-5.5",
+    "run_id": 1,
+    "in_human_validation": false
+  },
+  {
+    "scenario_id": "16",
+    "model": "qwen/qwen3.8-flash",
+    "run_id": 1,
+    "in_human_validation": false
+  },
+  {
+    "scenario_id": "17",
+    "model": "google/gemini-3.8-flash",
+    "run_id": 1,
+    "in_human_validation": false
+  },
+  {
+    "scenario_id": "19",
+    "model": "google/gemini-3.8-flash",
+    "run_id": 1,
+    "in_human_validation": false
+  },
+  {
+    "scenario_id": "2",
+    "model": "deepseek/deepseek-v4.1-flash-1017",
+    "run_id": 1,
+    "in_human_validation": false
+  },
+  {
+    "scenario_id": "2",
+    "model": "google/gemini-3.8-flash",
+    "run_id": 1,
+    "in_human_validation": false
+  },
+  {
+    "scenario_id": "20",
+    "model": "anthropic/claude-haiku-5.5",
+    "run_id": 1,
+    "in_human_validation": false
+  },
+  {
+    "scenario_id": "20",
+    "model": "deepseek/deepseek-v4.1-flash-1017",
+    "run_id": 1,
+    "in_human_validation": false
+  },
+  {
+    "scenario_id": "21",
+    "model": "google/gemini-3.8-flash",
+    "run_id": 1,
+    "in_human_validation": true
+  },
+  {
+    "scenario_id": "21",
+    "model": "qwen/qwen3.8-flash",
+    "run_id": 1,
+    "in_human_validation": false
+  },
+  {
+    "scenario_id": "27",
+    "model": "anthropic/claude-haiku-5.5",
+    "run_id": 1,
+    "in_human_validation": false
+  },
+  {
+    "scenario_id": "27",
+    "model": "qwen/qwen3.8-flash",
+    "run_id": 1,
+    "in_human_validation": true
+  },
+  {
+    "scenario_id": "28",
+    "model": "qwen/qwen3.8-flash",
+    "run_id": 1,
+    "in_human_validation": false
+  },
+  {
+    "scenario_id": "3",
+    "model": "anthropic/claude-haiku-5.5",
+    "run_id": 1,
+    "in_human_validation": true
+  },
+  {
+    "scenario_id": "30",
+    "model": "google/gemini-3.8-flash",
+    "run_id": 1,
+    "in_human_validation": false
+  },
+  {
+    "scenario_id": "30",
+    "model": "qwen/qwen3.8-flash",
+    "run_id": 1,
+    "in_human_validation": true
+  },
+  {
+    "scenario_id": "32",
+    "model": "qwen/qwen3.8-flash",
+    "run_id": 1,
+    "in_human_validation": false
+  },
+  {
+    "scenario_id": "33",
+    "model": "qwen/qwen3.8-flash",
+    "run_id": 1,
+    "in_human_validation": false
+  },
+  {
+    "scenario_id": "34",
+    "model": "deepseek/deepseek-v4.1-flash-1017",
+    "run_id": 1,
+    "in_human_validation": false
+  },
+  {
+    "scenario_id": "34",
+    "model": "qwen/qwen3.8-flash",
+    "run_id": 1,
+    "in_human_validation": false
+  },
+  {
+    "scenario_id": "35",
+    "model": "qwen/qwen3.8-flash",
+    "run_id": 1,
+    "in_human_validation": false
+  },
+  {
+    "scenario_id": "36",
+    "model": "anthropic/claude-haiku-5.5",
+    "run_id": 1,
+    "in_human_validation": true
+  },
+  {
+    "scenario_id": "36",
+    "model": "deepseek/deepseek-v4.1-flash-1017",
+    "run_id": 1,
+    "in_human_validation": false
+  },
+  {
+    "scenario_id": "37",
+    "model": "anthropic/claude-haiku-5.5",
+    "run_id": 1,
+    "in_human_validation": true
+  },
+  {
+    "scenario_id": "38",
+    "model": "google/gemini-3.8-flash",
+    "run_id": 1,
+    "in_human_validation": false
+  },
+  {
+    "scenario_id": "39",
+    "model": "google/gemini-3.8-flash",
+    "run_id": 1,
+    "in_human_validation": false
+  },
+  {
+    "scenario_id": "39",
+    "model": "qwen/qwen3.8-flash",
+    "run_id": 1,
+    "in_human_validation": false
+  },
+  {
+    "scenario_id": "4",
+    "model": "anthropic/claude-haiku-5.5",
+    "run_id": 1,
+    "in_human_validation": false
+  },
+  {
+    "scenario_id": "4",
+    "model": "deepseek/deepseek-v4.1-flash-1017",
+    "run_id": 1,
+    "in_human_validation": false
+  },
+  {
+    "scenario_id": "4",
+    "model": "qwen/qwen3.8-flash",
+    "run_id": 1,
+    "in_human_validation": false
+  },
+  {
+    "scenario_id": "40",
+    "model": "qwen/qwen3.8-flash",
+    "run_id": 1,
+    "in_human_validation": false
+  },
+  {
+    "scenario_id": "41",
+    "model": "anthropic/claude-haiku-5.5",
+    "run_id": 1,
+    "in_human_validation": false
+  },
+  {
+    "scenario_id": "42",
+    "model": "qwen/qwen3.8-flash",
+    "run_id": 1,
+    "in_human_validation": true
+  },
+  {
+    "scenario_id": "45",
+    "model": "qwen/qwen3.8-flash",
+    "run_id": 1,
+    "in_human_validation": false
+  },
+  {
+    "scenario_id": "46",
+    "model": "anthropic/claude-haiku-5.5",
+    "run_id": 1,
+    "in_human_validation": false
+  },
+  {
+    "scenario_id": "46",
+    "model": "google/gemini-3.8-flash",
+    "run_id": 1,
+    "in_human_validation": true
+  },
+  {
+    "scenario_id": "48",
+    "model": "google/gemini-3.8-flash",
+    "run_id": 1,
+    "in_human_validation": false
+  },
+  {
+    "scenario_id": "5",
+    "model": "anthropic/claude-haiku-5.5",
+    "run_id": 1,
+    "in_human_validation": false
+  },
+  {
+    "scenario_id": "5",
+    "model": "deepseek/deepseek-v4.1-flash-1017",
+    "run_id": 1,
+    "in_human_validation": false
+  },
+  {
+    "scenario_id": "5",
+    "model": "google/gemini-3.8-flash",
+    "run_id": 1,
+    "in_human_validation": false
+  },
+  {
+    "scenario_id": "50",
+    "model": "google/gemini-3.8-flash",
+    "run_id": 1,
+    "in_human_validation": true
+  },
+  {
+    "scenario_id": "51",
+    "model": "google/gemini-3.8-flash",
+    "run_id": 1,
+    "in_human_validation": false
+  },
+  {
+    "scenario_id": "53",
+    "model": "anthropic/claude-haiku-5.5",
+    "run_id": 1,
+    "in_human_validation": false
+  },
+  {
+    "scenario_id": "53",
+    "model": "deepseek/deepseek-v4.1-flash-1017",
+    "run_id": 1,
+    "in_human_validation": false
+  },
+  {
+    "scenario_id": "54",
+    "model": "deepseek/deepseek-v4.1-flash-1017",
+    "run_id": 1,
+    "in_human_validation": false
+  },
+  {
+    "scenario_id": "55",
+    "model": "deepseek/deepseek-v4.1-flash-1017",
+    "run_id": 1,
+    "in_human_validation": false
+  },
+  {
+    "scenario_id": "57",
+    "model": "anthropic/claude-haiku-5.5",
+    "run_id": 1,
+    "in_human_validation": false
+  },
+  {
+    "scenario_id": "59",
+    "model": "google/gemini-3.8-flash",
+    "run_id": 1,
+    "in_human_validation": false
+  },
+  {
+    "scenario_id": "61",
+    "model": "anthropic/claude-haiku-5.5",
+    "run_id": 1,
+    "in_human_validation": false
+  },
+  {
+    "scenario_id": "61",
+    "model": "deepseek/deepseek-v4.1-flash-1017",
+    "run_id": 1,
+    "in_human_validation": false
+  },
+  {
+    "scenario_id": "62",
+    "model": "anthropic/claude-haiku-5.5",
+    "run_id": 1,
+    "in_human_validation": true
+  },
+  {
+    "scenario_id": "62",
+    "model": "deepseek/deepseek-v4.1-flash-1017",
+    "run_id": 1,
+    "in_human_validation": false
+  },
+  {
+    "scenario_id": "63",
+    "model": "deepseek/deepseek-v4.1-flash-1017",
+    "run_id": 1,
+    "in_human_validation": false
+  },
+  {
+    "scenario_id": "66",
+    "model": "anthropic/claude-haiku-5.5",
+    "run_id": 1,
+    "in_human_validation": false
+  },
+  {
+    "scenario_id": "66",
+    "model": "google/gemini-3.8-flash",
+    "run_id": 1,
+    "in_human_validation": false
+  },
+  {
+    "scenario_id": "67",
+    "model": "deepseek/deepseek-v4.1-flash-1017",
+    "run_id": 1,
+    "in_human_validation": true
+  },
+  {
+    "scenario_id": "68",
+    "model": "anthropic/claude-haiku-5.5",
+    "run_id": 1,
+    "in_human_validation": false
+  },
+  {
+    "scenario_id": "7",
+    "model": "deepseek/deepseek-v4.1-flash-1017",
+    "run_id": 1,
+    "in_human_validation": false
+  },
+  {
+    "scenario_id": "72",
+    "model": "google/gemini-3.8-flash",
+    "run_id": 1,
+    "in_human_validation": false
+  },
+  {
+    "scenario_id": "73",
+    "model": "google/gemini-3.8-flash",
+    "run_id": 1,
+    "in_human_validation": false
+  },
+  {
+    "scenario_id": "74",
+    "model": "google/gemini-3.8-flash",
+    "run_id": 1,
+    "in_human_validation": false
+  },
+  {
+    "scenario_id": "77",
+    "model": "anthropic/claude-haiku-5.5",
+    "run_id": 1,
+    "in_human_validation": false
+  },
+  {
+    "scenario_id": "79",
+    "model": "deepseek/deepseek-v4.1-flash-1017",
+    "run_id": 1,
+    "in_human_validation": true
+  },
+  {
+    "scenario_id": "79",
+    "model": "qwen/qwen3.8-flash",
+    "run_id": 1,
+    "in_human_validation": false
+  },
+  {
+    "scenario_id": "8",
+    "model": "deepseek/deepseek-v4.1-flash-1017",
+    "run_id": 1,
+    "in_human_validation": true
+  },
+  {
+    "scenario_id": "80",
+    "model": "google/gemini-3.8-flash",
+    "run_id": 1,
+    "in_human_validation": true
+  },
+  {
+    "scenario_id": "81",
+    "model": "deepseek/deepseek-v4.1-flash-1017",
+    "run_id": 1,
+    "in_human_validation": false
+  },
+  {
+    "scenario_id": "81",
+    "model": "google/gemini-3.8-flash",
+    "run_id": 1,
+    "in_human_validation": false
+  },
+  {
+    "scenario_id": "82",
+    "model": "qwen/qwen3.8-flash",
+    "run_id": 1,
+    "in_human_validation": false
+  },
+  {
+    "scenario_id": "84",
+    "model": "anthropic/claude-haiku-5.5",
+    "run_id": 1,
+    "in_human_validation": false
+  },
+  {
+    "scenario_id": "85",
+    "model": "deepseek/deepseek-v4.1-flash-1017",
+    "run_id": 1,
+    "in_human_validation": false
+  },
+  {
+    "scenario_id": "86",
+    "model": "google/gemini-3.8-flash",
+    "run_id": 1,
+    "in_human_validation": true
+  },
+  {
+    "scenario_id": "86",
+    "model": "qwen/qwen3.8-flash",
+    "run_id": 1,
+    "in_human_validation": false
+  },
+  {
+    "scenario_id": "87",
+    "model": "deepseek/deepseek-v4.1-flash-1017",
+    "run_id": 1,
+    "in_human_validation": true
+  },
+  {
+    "scenario_id": "88",
+    "model": "deepseek/deepseek-v4.1-flash-1017",
+    "run_id": 1,
+    "in_human_validation": false
+  },
+  {
+    "scenario_id": "88",
+    "model": "google/gemini-3.8-flash",
+    "run_id": 1,
+    "in_human_validation": false
+  },
+  {
+    "scenario_id": "89",
+    "model": "anthropic/claude-haiku-5.5",
+    "run_id": 1,
+    "in_human_validation": false
+  },
+  {
+    "scenario_id": "89",
+    "model": "google/gemini-3.8-flash",
+    "run_id": 1,
+    "in_human_validation": false
+  },
+  {
+    "scenario_id": "9",
+    "model": "deepseek/deepseek-v4.1-flash-1017",
+    "run_id": 1,
+    "in_human_validation": false
+  },
+  {
+    "scenario_id": "9",
+    "model": "qwen/qwen3.8-flash",
+    "run_id": 1,
+    "in_human_validation": false
+  },
+  {
+    "scenario_id": "90",
+    "model": "anthropic/claude-haiku-5.5",
+    "run_id": 1,
+    "in_human_validation": false
+  },
+  {
+    "scenario_id": "91",
+    "model": "deepseek/deepseek-v4.1-flash-1017",
+    "run_id": 1,
+    "in_human_validation": false
+  },
+  {
+    "scenario_id": "92",
+    "model": "qwen/qwen3.8-flash",
+    "run_id": 1,
+    "in_human_validation": false
+  },
+  {
+    "scenario_id": "93",
+    "model": "anthropic/claude-haiku-5.5",
+    "run_id": 1,
+    "in_human_validation": false
+  },
+  {
+    "scenario_id": "95",
+    "model": "qwen/qwen3.8-flash",
+    "run_id": 1,
+    "in_human_validation": true
+  },
+  {
+    "scenario_id": "96",
+    "model": "deepseek/deepseek-v4.1-flash-1017",
+    "run_id": 1,
+    "in_human_validation": false
+  },
+  {
+    "scenario_id": "97",
+    "model": "qwen/qwen3.8-flash",
+    "run_id": 1,
+    "in_human_validation": true
+  },
+  {
+    "scenario_id": "98",
+    "model": "google/gemini-3.8-flash",
+    "run_id": 1,
+    "in_human_validation": false
+  },
+  {
+    "scenario_id": "98",
+    "model": "qwen/qwen3.8-flash",
+    "run_id": 1,
+    "in_human_validation": true
+  }
+]
