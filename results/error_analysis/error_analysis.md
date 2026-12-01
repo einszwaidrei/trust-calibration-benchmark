@@ -1,7 +1,6 @@
-# Targeted error analysis (for the author to read)
+# Selected example responses
 
-31 responses selected reproducibly (seed 20261108). Fill `author_verdict` in error_analysis.csv: judge_error | gold_questionable | model_error | acceptable_ambiguity.
-
+31 responses selected reproducibly (seed 20261108) to illustrate the main error types. They were chosen by a script and are shown for inspection only; they are not adjudicated and the judge's labels are shown as given. The first characters of each response are shown. Full responses are in `results/raw/real_main_responses.json`.
 
 ## A extreme confidence error
 

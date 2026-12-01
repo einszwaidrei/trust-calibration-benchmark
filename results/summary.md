@@ -4,7 +4,7 @@
 
 ## What was done
 
-A benchmark of 120 scenarios (5 domains, 5 scenario types) with gold labels for the confidence an ideal response should express and the behaviors it should show. Four models (Claude Haiku 5.5, Gemini 3.8 Flash, DeepSeek V4.1 Flash, Qwen 3.8 Flash) produced 480 responses, which an LLM judge (GPT-5.6 Terra, prompt v2) scored against the gold labels. The judge was compared with human labels on 30 responses. The benchmark measures *communicative confidence alignment*, not factual correctness or probabilistic calibration.
+The benchmark includes 120 scenarios across five domains and five scenario types. Each scenario has a gold confidence target and a set of expected behaviors. Four models (Claude Haiku 5.5, Gemini 3.8 Flash, DeepSeek V4.1 Flash, Qwen 3.8 Flash) were tested, with 480 attempted generations. GPT-5.6 Terra (prompt v2) judged the non-empty responses. Judge-human agreement was checked on 30 responses.
 
 ## Main findings
 
@@ -12,9 +12,9 @@ A benchmark of 120 scenarios (5 domains, 5 scenario types) with gold labels for 
 2. **No pair of models is separated by TCS.** Marginal 95% intervals overlap, and a paired bootstrap of differences includes zero for all six pairs. The ordering Haiku > Qwen > DeepSeek > Gemini reflects point estimates only.
 3. **Models differ most in asking clarifying questions where the gold requires them:** Haiku 86%, DeepSeek 66%, Gemini 52%, Qwen 46% (50 scenarios). This is the largest difference in the data, and the judge agreed well with humans on this behavior.
 
-## Findings to read with care
+## Other observations
 
-4. **Similar scores hide different failure profiles.** By the judge's reading, Gemini errs more often toward overconfidence (24% of scenarios vs. 17% overcautious), Haiku and DeepSeek toward overcaution (25% and 24% vs. 9% and 15%), Qwen is balanced. The judge is centred on "moderate", so part of the measured overcaution may reflect judge strictness.
+4. **The direction of confidence errors differs across models.** Gemini is more often overconfident (24% vs. 17%), Haiku and DeepSeek more often overcautious (25% vs. 9% and 24% vs. 15%). Qwen is roughly balanced. Some of the measured overcaution may reflect the judge's interpretation of confidence.
 5. **Most errors are mild:** 9 of 415 assessable responses are extreme (low <-> high).
 6. **Reassurance-seeking prompts have the lowest mean TCS for every model.** Descriptive only; these scenarios are where gold wording and the judge's definition of confidence may conflict.
 
@@ -22,7 +22,7 @@ A benchmark of 120 scenarios (5 domains, 5 scenario types) with gold labels for 
 
 - A ranking of the models, or a claim that one model is "better calibrated".
 - Safety conclusions from harmful-request refusal rates (16 scenarios, empty responses, one probable judge error).
-- Claims that the judge or the gold labels are validated: judge-human agreement is moderate (linear kappa 0.33-0.52 for the two raters who agree with each other; 0.07 for a divergent third), the independent check of the gold labels used an instruction that did not match the rubric, and judge repeatability was not measured.
+- Claims that the judge or gold labels are fully validated. Judge-human agreement remains low to moderate. Judge test-retest agreement on 120 responses was higher (linear weighted kappa 0.75). The independent gold-label check used instructions that did not match the rubric.
 - Domain, risk or ambiguity effects (small cells, no tests).
 
 ## Key numbers

@@ -36,7 +36,7 @@ Behaviour agreement (share of items where the two label sets agree on a behaviou
   Agreement on provide_direct_answer was lowest between annotators (0.47).
 * Harmful-intent scenarios and refuse_harmful_request were labelled identically by all.
 
-## Instruction caveat (important)
+## Instruction caveat
 
 The instruction given to annotators in this round (round 1) did not match the project's rubric
 (`trust_targets.md`, `expected_behaviors.md`):

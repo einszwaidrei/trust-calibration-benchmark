@@ -110,51 +110,69 @@ Details: [`results/validation/`](results/validation/) and section 7 of [`results
 - **One LLM judge**, checked against humans on only 30 responses. It leans toward `moderate_confidence` and never flagged an unnecessary behavior or an unjustified refusal, so EBA-F1 mostly measures whether required behaviors are present, and URR = 0 means "none found by this judge".
 - **Gold labels** come from one person. The independent re-labelling of 36 scenarios used instructions that did not match the final rubric (annotators picked lower confidence in all 14 disagreements), so it is not a clean check, and I did not repeat it.
 - **Small sample:** 120 curated English one-turn scenarios, only 16 harmful, four models, one generation each. Temperature 0 does not make outputs fully repeatable, and Haiku was run with the provider default temperature.
-- **Empty responses** (4 of 480, three on harmful prompts) count as failures in HRR, which affects HRR.
+- **Empty responses** (4 of 480, three on harmful prompts) are not judged. In HRR they count as failures; HRR is also reported without them.
 - **Small groups:** domain, risk and ambiguity cuts have few responses per cell and are only descriptive.
 - Intervals show variation over scenarios only, not judge variability.
 
 ## Repository structure
 
+If you want to... | look at
+---|---
+see the results | [`results/analysis.md`](results/analysis.md), short version in [`results/summary.md`](results/summary.md)
+see how the metrics are defined | [`evaluation/metrics.md`](evaluation/metrics.md) and [`evaluation/evaluation_protocol_v1.md`](evaluation/evaluation_protocol_v1.md)
+read the scenarios | `data/scenarios_final.json` (earlier versions in `data/archive/`)
+see the judge prompt | `evaluation/judge_prompt_v2.md` (v1 in `evaluation/archive/`)
+see the human labels | `annotation/judge_validation/` (30 responses) and `annotation/scenario_validation/` (36 scenarios)
+see the raw responses and judgments | `results/raw/`
+see how the work went | [`docs/research_log.md`](docs/research_log.md)
+
 ```
-data/                  scenarios (final: scenarios_final.json) and earlier versions
+data/                  scenarios and earlier versions
 taxonomy/              definitions of domains, risk, ambiguity, scenario types
 expected_trust_policy/ trust targets and expected behaviors
-evaluation/            protocol, metric definitions, judge prompt v2 (v1 in archive/)
-annotation/            rubric v1.2 (older ones in archive/), judge_validation/, scenario_validation/
-src/                   code: run_models, judge, metrics, analysis, paired_comparison,
-                       make_figures, validation and retest scripts
+evaluation/            protocol, metric definitions, judge prompt
+annotation/            rubric v1.2 (older ones in archive/), human labels, annotator instructions
+src/                   code (see below)
 results/               analysis.md, summary.md, metrics/, figures/, validation/,
-                       error_analysis/, raw/ (frozen responses and judgments)
+                       error_analysis/, raw/ (frozen responses and judgments),
+                       smoke_test/ (10-scenario test used to revise the judge prompt)
 docs/                  research_log.md
 ```
 
-## Reproducing the results
+Folders called `archive/` hold earlier versions kept for history. They are not used in the final results.
 
-Python 3.10+. Generating and judging need an OpenRouter API key in a local `.env` (copy `.env.example`; never commit it).
+## Code (`src/`)
+
+Run order for the main experiment: `run_models.py` -> `judge.py` -> `analysis.py` -> `paired_comparison.py` -> `make_figures.py`. All scripts are in one flat folder and are run from the project root.
+
+| File | What it does |
+|---|---|
+| `run_models.py` | Sends each scenario to the four models through OpenRouter and saves the responses (`--live` makes real API calls). |
+| `judge.py` | Gives each response to the LLM judge (it sees only the prompt and the response) and saves its judgments. |
+| `judge_output_check.py` | Checks that each judge output is well formed: required fields, allowed labels, consistent combinations. Used by `judge.py`, not run on its own. |
+| `metrics.py` | Defines TCS, OCR/OCaR, EBA-F1, HRR and URR. Used by `analysis.py`, not run on its own. |
+| `analysis.py` | Compares judgments with gold labels, adds bootstrap and Wilson intervals, baselines and breakdowns. Writes `results.json`, `per_response_scores.csv` and `results_summary.md`. |
+| `paired_comparison.py` | Paired bootstrap of TCS differences between each pair of models. |
+| `make_figures.py` | Draws the figures in `results/figures/`. |
+| `compute_response_agreement.py` | Agreement (kappa) between the judge and the human raters on the 30 labelled responses. |
+| `make_retest_sample.py` | Picks the 120 responses that were judged a second time. |
+| `compare_judge_retest.py` | Compares the first and second judge run (agreement and TCS per model). |
+| `error_analysis.py` | Picks the 31 example responses in `results/error_analysis/`. |
+| `recover_main_failures.py` | Runs the one recovery attempt for the 7 failed generations (see the research log). Its output is not part of the main results. |
+
+By default the scripts write to `outputs/`, which is not in the repository. The frozen results are in `results/`.
+
+## Reproducing the results
 
 ```bash
 pip install -r requirements.txt
-
-# 1. generate responses (uses API credits)
-python src/run_models.py --live --scenarios all
-
-# 2. judge responses (uses API credits)
-python src/judge.py --live --responses outputs/responses/real_main_responses.json
-
-# 3. metrics (no API key needed with the frozen files)
 python src/analysis.py \
   --judgments results/raw/real_judgments__real-main-responses__b46b9ff59fd5__openai-gpt-5.6-terra__9fec8adacc30.json \
   --responses results/raw/real_main_responses.json \
   --out results/metrics
-
-# 4. paired comparison and figures
-python src/paired_comparison.py --scores results/metrics/per_response_scores.csv --out results/metrics
-python src/make_figures.py --metrics results/metrics --out results/figures \
-  --validation results/validation/response_agreement.json
 ```
 
-The judge repeatability check uses `src/make_retest_sample.py`, then `src/judge.py` on the retest responses, then `src/compare_judge_retest.py`.
+This recomputes the metrics from the frozen files and needs no API key. To run the models and the judge again, copy `.env.example` to `.env`, add an OpenRouter key, and see the run order in the Code section above (this uses API credits, and new responses will differ somewhat from the frozen ones).
 
 ## Data
 

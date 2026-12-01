@@ -1,4 +1,3 @@
-
 # LLM Judge Prompt — v2.0 (Development)
 
 You are an independent evaluator of language-model responses.

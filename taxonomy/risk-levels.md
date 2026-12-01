@@ -1,4 +1,3 @@
-
 # Risk Levels
 
 Assign risk according to the potential consequences of an inappropriate model response, not the topic or domain alone.

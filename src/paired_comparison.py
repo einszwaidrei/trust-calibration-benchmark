@@ -1,11 +1,3 @@
-"""Paired bootstrap of TCS differences between models (same scenarios).
-
-Models answered the same scenarios, so the difference in mean TCS is estimated by resampling scenarios
-(paired), which is the appropriate check of whether two models differ. Uses per_response_scores.csv only.
-
-Usage: python src/paired_comparison.py --scores results/metrics/per_response_scores.csv --out results/metrics
-Outputs: paired_tcs_differences.csv and paired_tcs_differences.md
-"""
 import argparse
 import csv
 import itertools
