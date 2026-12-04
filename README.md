@@ -1,4 +1,4 @@
-# Trust Calibration Benchmark
+# Trust Calibration Benchmark: Evaluating Context-Appropriate LLM Confidence
 
 A benchmark for checking whether large language models show the right level of
 confidence for the situation: sure when a direct answer is fine, careful when
